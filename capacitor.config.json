@@ -1,1 +1,5 @@
-
+{
+  "appId": "com.elqquiz.app",
+  "appName": "ElQQuiz",
+  "webDir": "www"
+}
